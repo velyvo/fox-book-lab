@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "fox-book-v1.2",
+  "bookId": "a80271f7-3a41-5b77-a243-5481c04f2395",
+  "title": "Count the Flowers",
+  "revisionId": "r1",
+  "language": "en",
+  "visual": {
+    "type": "images"
+  },
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "01.jpg",
+      "pageId": "p01",
+      "time": [
+        0.0,
+        2.0766
+      ]
+    },
+    {
+      "image": "02.jpg",
+      "pageId": "p02",
+      "time": [
+        2.0766,
+        4.1348
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "pageId": "p03",
+      "time": [
+        4.1348,
+        6.4936
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "pageId": "p04",
+      "time": [
+        6.4936,
+        8.7709
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "pageId": "p05",
+      "time": [
+        8.7709,
+        11.0367
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "pageId": "p06",
+      "time": [
+        11.0367,
+        13.4142
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "pageId": "p07",
+      "time": [
+        13.4142,
+        15.4926
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "pageId": "p08",
+      "time": [
+        15.4926,
+        17.812
+      ]
+    }
+  ],
+  "audio": {
+    "mode": "full",
+    "url": "story.mp3",
+    "duration": 17.812
+  }
+}

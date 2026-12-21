@@ -1,0 +1,2151 @@
+{
+  "schemaVersion": "fox-book-v1.2",
+  "bookId": "496192e3-9c2a-53b4-b81b-7bf93f67f4bc",
+  "title": "A Day with Flowers",
+  "revisionId": "r1",
+  "language": "en",
+  "visual": {
+    "type": "images"
+  },
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "01.jpg",
+      "pageId": "p01",
+      "pageAudio": "01.mp3",
+      "pageAudioDuration": 2.3508,
+      "sentences": [
+        {
+          "text": "We can see one blue flower.",
+          "zh": "我们能看见1个蓝色的花朵。",
+          "time": [
+            0,
+            2.3508
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w0-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.22339,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.29587,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37921,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.46004,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54421,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w0-5",
+          "word": "flower",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64003,
+            0.85,
+            0.13659,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "01.guide.mp3",
+      "guideText": "What color do you see? Blue. Count with me! one. We can see one blue flower."
+    },
+    {
+      "image": "02.jpg",
+      "pageId": "p02",
+      "pageAudio": "02.mp3",
+      "pageAudioDuration": 2.5812,
+      "sentences": [
+        {
+          "text": "We can see two golden flowers.",
+          "zh": "我们能看见2个金色的花朵。",
+          "time": [
+            0,
+            2.5812
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w1-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.18754,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.26003,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.34336,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.42419,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.50668,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w1-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65333,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "02.guide.mp3",
+      "guideText": "What color do you see? Golden. Count with me! one, two. We can see two golden flowers."
+    },
+    {
+      "image": "03.jpg",
+      "pageId": "p03",
+      "pageAudio": "03.mp3",
+      "pageAudioDuration": 2.5378,
+      "sentences": [
+        {
+          "text": "We can see three purple flowers.",
+          "zh": "我们能看见3个紫色的花朵。",
+          "time": [
+            0,
+            2.5378
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w2-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.17504,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.24753,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.33086,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.41169,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52668,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w2-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66583,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "03.guide.mp3",
+      "guideText": "What color do you see? Purple. Count with me! one, two, three. We can see three purple flowers."
+    },
+    {
+      "image": "04.jpg",
+      "pageId": "p04",
+      "pageAudio": "04.mp3",
+      "pageAudioDuration": 2.4833,
+      "sentences": [
+        {
+          "text": "We can see four green flowers.",
+          "zh": "我们能看见4个绿色的花朵。",
+          "time": [
+            0,
+            2.4833
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w3-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.19338,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.26587,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.3492,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.43003,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52085,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w3-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64749,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "04.guide.mp3",
+      "guideText": "What color do you see? Green. Count with me! one, two, three, four. We can see four green flowers."
+    },
+    {
+      "image": "05.jpg",
+      "pageId": "p05",
+      "pageAudio": "05.mp3",
+      "pageAudioDuration": 2.6342,
+      "sentences": [
+        {
+          "text": "We can see five pink flowers.",
+          "zh": "我们能看见5个粉色的花朵。",
+          "time": [
+            0,
+            2.6342
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w4-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.21419,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28668,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37001,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-3",
+          "word": "five",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45085,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-4",
+          "word": "pink",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53168,
+            0.85,
+            0.085,
+            0.08
+          ],
+          "zh": "粉色"
+        },
+        {
+          "wordId": "w4-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.62668,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "05.guide.mp3",
+      "guideText": "What color do you see? Pink. Count with me! one, two, three, four, five. We can see five pink flowers."
+    },
+    {
+      "image": "06.jpg",
+      "pageId": "p06",
+      "pageAudio": "06.mp3",
+      "pageAudioDuration": 2.5349,
+      "sentences": [
+        {
+          "text": "We can see six red flowers.",
+          "zh": "我们能看见6个红色的花朵。",
+          "time": [
+            0,
+            2.5349
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w5-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.23087,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.30335,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.38669,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-3",
+          "word": "six",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.46752,
+            0.85,
+            0.055,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-4",
+          "word": "red",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53252,
+            0.85,
+            0.06749,
+            0.08
+          ],
+          "zh": "红色"
+        },
+        {
+          "wordId": "w5-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.61001,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "06.guide.mp3",
+      "guideText": "What color do you see? Red. Count with me! one, two, three, four, five, six. We can see six red flowers."
+    },
+    {
+      "image": "07.jpg",
+      "pageId": "p07",
+      "pageAudio": "07.mp3",
+      "pageAudioDuration": 2.6023,
+      "sentences": [
+        {
+          "text": "We can see one golden flower.",
+          "zh": "我们能看见1个金色的花朵。",
+          "time": [
+            0,
+            2.6023
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w6-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.19797,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.27046,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.35379,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.43462,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.51879,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w6-5",
+          "word": "flower",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66544,
+            0.85,
+            0.13659,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "07.guide.mp3",
+      "guideText": "What color do you see? Golden. Count with me! one. We can see one golden flower."
+    },
+    {
+      "image": "08.jpg",
+      "pageId": "p08",
+      "pageAudio": "08.mp3",
+      "pageAudioDuration": 2.4978,
+      "sentences": [
+        {
+          "text": "We can see two purple flowers.",
+          "zh": "我们能看见2个紫色的花朵。",
+          "time": [
+            0,
+            2.4978
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w7-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.19129,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.26378,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.34711,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.42794,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.51043,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w7-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64958,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "08.guide.mp3",
+      "guideText": "What color do you see? Purple. Count with me! one, two. We can see two purple flowers."
+    },
+    {
+      "image": "09.jpg",
+      "pageId": "p09",
+      "pageAudio": "09.mp3",
+      "pageAudioDuration": 2.4515,
+      "sentences": [
+        {
+          "text": "We can see three green flowers.",
+          "zh": "我们能看见3个绿色的花朵。",
+          "time": [
+            0,
+            2.4515
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w8-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.1813,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.25378,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.33712,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.41795,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53294,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w8-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65958,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "09.guide.mp3",
+      "guideText": "What color do you see? Green. Count with me! one, two, three. We can see three green flowers."
+    },
+    {
+      "image": "10.jpg",
+      "pageId": "p10",
+      "pageAudio": "10.mp3",
+      "pageAudioDuration": 2.5414,
+      "sentences": [
+        {
+          "text": "We can see four pink flowers.",
+          "zh": "我们能看见4个粉色的花朵。",
+          "time": [
+            0,
+            2.5414
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w9-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.2092,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28169,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.36502,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.44585,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-4",
+          "word": "pink",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53667,
+            0.85,
+            0.085,
+            0.08
+          ],
+          "zh": "粉色"
+        },
+        {
+          "wordId": "w9-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.63167,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "10.guide.mp3",
+      "guideText": "What color do you see? Pink. Count with me! one, two, three, four. We can see four pink flowers."
+    },
+    {
+      "image": "11.jpg",
+      "pageId": "p11",
+      "pageAudio": "11.mp3",
+      "pageAudioDuration": 2.4862,
+      "sentences": [
+        {
+          "text": "We can see five red flowers.",
+          "zh": "我们能看见5个红色的花朵。",
+          "time": [
+            0,
+            2.4862
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w10-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.22295,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.29544,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37877,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-3",
+          "word": "five",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.4596,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-4",
+          "word": "red",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54044,
+            0.85,
+            0.06749,
+            0.08
+          ],
+          "zh": "红色"
+        },
+        {
+          "wordId": "w10-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.61792,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "11.guide.mp3",
+      "guideText": "What color do you see? Red. Count with me! one, two, three, four, five. We can see five red flowers."
+    },
+    {
+      "image": "12.jpg",
+      "pageId": "p12",
+      "pageAudio": "12.mp3",
+      "pageAudioDuration": 2.5217,
+      "sentences": [
+        {
+          "text": "We can see six blue flowers.",
+          "zh": "我们能看见6个蓝色的花朵。",
+          "time": [
+            0,
+            2.5217
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w11-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.2217,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.29419,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37752,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-3",
+          "word": "six",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45835,
+            0.85,
+            0.055,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52335,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w11-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.61917,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "12.guide.mp3",
+      "guideText": "What color do you see? Blue. Count with me! one, two, three, four, five, six. We can see six blue flowers."
+    },
+    {
+      "image": "13.jpg",
+      "pageId": "p13",
+      "pageAudio": "13.mp3",
+      "pageAudioDuration": 2.5085,
+      "sentences": [
+        {
+          "text": "We can see one purple flower.",
+          "zh": "我们能看见1个紫色的花朵。",
+          "time": [
+            0,
+            2.5085
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w12-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20172,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w12-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.27421,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w12-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.35754,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w12-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.43837,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w12-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52254,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w12-5",
+          "word": "flower",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66169,
+            0.85,
+            0.13659,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "13.guide.mp3",
+      "guideText": "What color do you see? Purple. Count with me! one. We can see one purple flower."
+    },
+    {
+      "image": "14.jpg",
+      "pageId": "p14",
+      "pageAudio": "14.mp3",
+      "pageAudioDuration": 2.402,
+      "sentences": [
+        {
+          "text": "We can see two green flowers.",
+          "zh": "我们能看见2个绿色的花朵。",
+          "time": [
+            0,
+            2.402
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w13-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.19755,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w13-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.27003,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w13-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.35337,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w13-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.4342,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w13-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.51669,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w13-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64333,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "14.guide.mp3",
+      "guideText": "What color do you see? Green. Count with me! one, two. We can see two green flowers."
+    },
+    {
+      "image": "15.jpg",
+      "pageId": "p15",
+      "pageAudio": "15.mp3",
+      "pageAudioDuration": 2.5183,
+      "sentences": [
+        {
+          "text": "We can see three pink flowers.",
+          "zh": "我们能看见3个粉色的花朵。",
+          "time": [
+            0,
+            2.5183
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w14-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.19712,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w14-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.2696,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w14-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.35294,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w14-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.43377,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w14-4",
+          "word": "pink",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54876,
+            0.85,
+            0.085,
+            0.08
+          ],
+          "zh": "粉色"
+        },
+        {
+          "wordId": "w14-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64376,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "15.guide.mp3",
+      "guideText": "What color do you see? Pink. Count with me! one, two, three. We can see three pink flowers."
+    },
+    {
+      "image": "16.jpg",
+      "pageId": "p16",
+      "pageAudio": "16.mp3",
+      "pageAudioDuration": 2.4498,
+      "sentences": [
+        {
+          "text": "We can see four red flowers.",
+          "zh": "我们能看见4个红色的花朵。",
+          "time": [
+            0,
+            2.4498
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w15-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.21796,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w15-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.29044,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w15-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37378,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w15-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45461,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w15-4",
+          "word": "red",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54543,
+            0.85,
+            0.06749,
+            0.08
+          ],
+          "zh": "红色"
+        },
+        {
+          "wordId": "w15-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.62292,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "16.guide.mp3",
+      "guideText": "What color do you see? Red. Count with me! one, two, three, four. We can see four red flowers."
+    },
+    {
+      "image": "17.jpg",
+      "pageId": "p17",
+      "pageAudio": "17.mp3",
+      "pageAudioDuration": 2.4682,
+      "sentences": [
+        {
+          "text": "We can see five blue flowers.",
+          "zh": "我们能看见5个蓝色的花朵。",
+          "time": [
+            0,
+            2.4682
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w16-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.21378,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w16-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28627,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w16-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.3696,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w16-3",
+          "word": "five",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45044,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w16-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53127,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w16-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.62709,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "17.guide.mp3",
+      "guideText": "What color do you see? Blue. Count with me! one, two, three, four, five. We can see five blue flowers."
+    },
+    {
+      "image": "18.jpg",
+      "pageId": "p18",
+      "pageAudio": "18.mp3",
+      "pageAudioDuration": 2.7694,
+      "sentences": [
+        {
+          "text": "We can see six golden flowers.",
+          "zh": "我们能看见6个金色的花朵。",
+          "time": [
+            0,
+            2.7694
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w17-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.19628,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w17-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.26877,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w17-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.3521,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w17-3",
+          "word": "six",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.43294,
+            0.85,
+            0.055,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w17-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.49794,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w17-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64459,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "18.guide.mp3",
+      "guideText": "What color do you see? Golden. Count with me! one, two, three, four, five, six. We can see six golden flowers."
+    },
+    {
+      "image": "19.jpg",
+      "pageId": "p19",
+      "pageAudio": "19.mp3",
+      "pageAudioDuration": 2.4221,
+      "sentences": [
+        {
+          "text": "We can see one green flower.",
+          "zh": "我们能看见1个绿色的花朵。",
+          "time": [
+            0,
+            2.4221
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w18-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20798,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w18-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28046,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w18-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.3638,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w18-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.44463,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w18-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.5288,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w18-5",
+          "word": "flower",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65544,
+            0.85,
+            0.13659,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "19.guide.mp3",
+      "guideText": "What color do you see? Green. Count with me! one. We can see one green flower."
+    },
+    {
+      "image": "20.jpg",
+      "pageId": "p20",
+      "pageAudio": "20.mp3",
+      "pageAudioDuration": 2.479,
+      "sentences": [
+        {
+          "text": "We can see two pink flowers.",
+          "zh": "我们能看见2个粉色的花朵。",
+          "time": [
+            0,
+            2.479
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w19-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.21337,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w19-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28585,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w19-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.36919,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w19-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45002,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w19-4",
+          "word": "pink",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53251,
+            0.85,
+            0.085,
+            0.08
+          ],
+          "zh": "粉色"
+        },
+        {
+          "wordId": "w19-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.62751,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "20.guide.mp3",
+      "guideText": "What color do you see? Pink. Count with me! one, two. We can see two pink flowers."
+    },
+    {
+      "image": "21.jpg",
+      "pageId": "p21",
+      "pageAudio": "21.mp3",
+      "pageAudioDuration": 2.4181,
+      "sentences": [
+        {
+          "text": "We can see three red flowers.",
+          "zh": "我们能看见3个红色的花朵。",
+          "time": [
+            0,
+            2.4181
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w20-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20587,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w20-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.27836,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w20-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.36169,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w20-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.44253,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w20-4",
+          "word": "red",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.55751,
+            0.85,
+            0.06749,
+            0.08
+          ],
+          "zh": "红色"
+        },
+        {
+          "wordId": "w20-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.635,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "21.guide.mp3",
+      "guideText": "What color do you see? Red. Count with me! one, two, three. We can see three red flowers."
+    },
+    {
+      "image": "22.jpg",
+      "pageId": "p22",
+      "pageAudio": "22.mp3",
+      "pageAudioDuration": 2.4128,
+      "sentences": [
+        {
+          "text": "We can see four blue flowers.",
+          "zh": "我们能看见4个蓝色的花朵。",
+          "time": [
+            0,
+            2.4128
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w21-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20879,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w21-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28128,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w21-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.36461,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w21-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.44544,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w21-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53626,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w21-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.63208,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "22.guide.mp3",
+      "guideText": "What color do you see? Blue. Count with me! one, two, three, four. We can see four blue flowers."
+    },
+    {
+      "image": "23.jpg",
+      "pageId": "p23",
+      "pageAudio": "23.mp3",
+      "pageAudioDuration": 2.7189,
+      "sentences": [
+        {
+          "text": "We can see five golden flowers.",
+          "zh": "我们能看见5个金色的花朵。",
+          "time": [
+            0,
+            2.7189
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w22-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.18837,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w22-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.26085,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w22-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.34419,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w22-3",
+          "word": "five",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.42502,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w22-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.50585,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w22-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65251,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "23.guide.mp3",
+      "guideText": "What color do you see? Golden. Count with me! one, two, three, four, five. We can see five golden flowers."
+    },
+    {
+      "image": "24.jpg",
+      "pageId": "p24",
+      "pageAudio": "24.mp3",
+      "pageAudioDuration": 2.6479,
+      "sentences": [
+        {
+          "text": "We can see six purple flowers.",
+          "zh": "我们能看见6个紫色的花朵。",
+          "time": [
+            0,
+            2.6479
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w23-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20003,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w23-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.27252,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w23-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.35585,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w23-3",
+          "word": "six",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.43669,
+            0.85,
+            0.055,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w23-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.50169,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w23-5",
+          "word": "flowers",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64084,
+            0.85,
+            0.15913,
+            0.08
+          ],
+          "zh": "花朵"
+        }
+      ],
+      "guideAudio": "24.guide.mp3",
+      "guideText": "What color do you see? Purple. Count with me! one, two, three, four, five, six. We can see six purple flowers."
+    }
+  ],
+  "audio": {
+    "mode": "per_page"
+  },
+  "wordCoverage": "full",
+  "quizzes": [
+    {
+      "quizId": "count",
+      "scope": "book",
+      "sourcePageId": "p02",
+      "type": "image_choice",
+      "prompt": "Find two flowers.",
+      "answerId": "b",
+      "options": [
+        {
+          "id": "a",
+          "label": "One",
+          "image": "01.jpg"
+        },
+        {
+          "id": "b",
+          "label": "Two",
+          "image": "02.jpg"
+        }
+      ]
+    }
+  ]
+}

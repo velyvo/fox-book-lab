@@ -1,0 +1,1095 @@
+{
+  "schemaVersion": "fox-book-v1.2",
+  "bookId": "80b0f701-7fd4-562e-9a09-2d428bdd8b39",
+  "title": "A Day with Kites",
+  "revisionId": "r1",
+  "language": "en",
+  "visual": {
+    "type": "images"
+  },
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "01.jpg",
+      "pageId": "p01",
+      "pageAudio": "01.mp3",
+      "pageAudioDuration": 2.4244,
+      "sentences": [
+        {
+          "text": "We can see one purple kite.",
+          "zh": "我们能看见1个紫色的风筝。",
+          "time": [
+            0,
+            2.4244
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w0-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.22753,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.30002,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.38335,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.46419,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54835,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w0-5",
+          "word": "kite",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.68751,
+            0.85,
+            0.08496,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "01.guide.mp3",
+      "guideText": "What color do you see? Purple. Count with me! one. We can see one purple kite."
+    },
+    {
+      "image": "02.jpg",
+      "pageId": "p02",
+      "pageAudio": "02.mp3",
+      "pageAudioDuration": 2.3743,
+      "sentences": [
+        {
+          "text": "We can see two green kites.",
+          "zh": "我们能看见2个绿色的风筝。",
+          "time": [
+            0,
+            2.3743
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w1-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.22338,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.29587,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.3792,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.46003,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54252,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w1-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66916,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "02.guide.mp3",
+      "guideText": "What color do you see? Green. Count with me! one, two. We can see two green kites."
+    },
+    {
+      "image": "03.jpg",
+      "pageId": "p03",
+      "pageAudio": "03.mp3",
+      "pageAudioDuration": 2.5011,
+      "sentences": [
+        {
+          "text": "We can see three pink kites.",
+          "zh": "我们能看见3个粉色的风筝。",
+          "time": [
+            0,
+            2.5011
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w2-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.22295,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.29544,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37877,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.4596,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-4",
+          "word": "pink",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.57459,
+            0.85,
+            0.085,
+            0.08
+          ],
+          "zh": "粉色"
+        },
+        {
+          "wordId": "w2-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66959,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "03.guide.mp3",
+      "guideText": "What color do you see? Pink. Count with me! one, two, three. We can see three pink kites."
+    },
+    {
+      "image": "04.jpg",
+      "pageId": "p04",
+      "pageAudio": "04.mp3",
+      "pageAudioDuration": 2.4097,
+      "sentences": [
+        {
+          "text": "We can see four red kites.",
+          "zh": "我们能看见4个红色的风筝。",
+          "time": [
+            0,
+            2.4097
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w3-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.24379,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.31628,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.39961,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.48044,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-4",
+          "word": "red",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.57126,
+            0.85,
+            0.06749,
+            0.08
+          ],
+          "zh": "红色"
+        },
+        {
+          "wordId": "w3-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64875,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "04.guide.mp3",
+      "guideText": "What color do you see? Red. Count with me! one, two, three, four. We can see four red kites."
+    },
+    {
+      "image": "05.jpg",
+      "pageId": "p05",
+      "pageAudio": "05.mp3",
+      "pageAudioDuration": 2.4312,
+      "sentences": [
+        {
+          "text": "We can see five blue kites.",
+          "zh": "我们能看见5个蓝色的风筝。",
+          "time": [
+            0,
+            2.4312
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w4-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.23962,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.3121,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.39544,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-3",
+          "word": "five",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.47627,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.5571,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w4-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65292,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "05.guide.mp3",
+      "guideText": "What color do you see? Blue. Count with me! one, two, three, four, five. We can see five blue kites."
+    },
+    {
+      "image": "06.jpg",
+      "pageId": "p06",
+      "pageAudio": "06.mp3",
+      "pageAudioDuration": 2.7316,
+      "sentences": [
+        {
+          "text": "We can see six golden kites.",
+          "zh": "我们能看见6个金色的风筝。",
+          "time": [
+            0,
+            2.7316
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w5-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.22212,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.2946,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37794,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-3",
+          "word": "six",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45877,
+            0.85,
+            0.055,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52377,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w5-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.67042,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "06.guide.mp3",
+      "guideText": "What color do you see? Golden. Count with me! one, two, three, four, five, six. We can see six golden kites."
+    },
+    {
+      "image": "07.jpg",
+      "pageId": "p07",
+      "pageAudio": "07.mp3",
+      "pageAudioDuration": 2.358,
+      "sentences": [
+        {
+          "text": "We can see one green kite.",
+          "zh": "我们能看见1个绿色的风筝。",
+          "time": [
+            0,
+            2.358
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w6-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.23379,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.30628,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.38961,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.47044,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.55461,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w6-5",
+          "word": "kite",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.68125,
+            0.85,
+            0.08496,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "07.guide.mp3",
+      "guideText": "What color do you see? Green. Count with me! one. We can see one green kite."
+    },
+    {
+      "image": "08.jpg",
+      "pageId": "p08",
+      "pageAudio": "08.mp3",
+      "pageAudioDuration": 2.4515,
+      "sentences": [
+        {
+          "text": "We can see two pink kites.",
+          "zh": "我们能看见2个粉色的风筝。",
+          "time": [
+            0,
+            2.4515
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w7-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.2392,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.31169,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.39502,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.47585,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-4",
+          "word": "pink",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.55834,
+            0.85,
+            0.085,
+            0.08
+          ],
+          "zh": "粉色"
+        },
+        {
+          "wordId": "w7-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65334,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "08.guide.mp3",
+      "guideText": "What color do you see? Pink. Count with me! one, two. We can see two pink kites."
+    },
+    {
+      "image": "09.jpg",
+      "pageId": "p09",
+      "pageAudio": "09.mp3",
+      "pageAudioDuration": 2.3776,
+      "sentences": [
+        {
+          "text": "We can see three red kites.",
+          "zh": "我们能看见3个红色的风筝。",
+          "time": [
+            0,
+            2.3776
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w8-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.23171,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.30419,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.38753,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.46836,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-4",
+          "word": "red",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.58335,
+            0.85,
+            0.06749,
+            0.08
+          ],
+          "zh": "红色"
+        },
+        {
+          "wordId": "w8-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66083,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "09.guide.mp3",
+      "guideText": "What color do you see? Red. Count with me! one, two, three. We can see three red kites."
+    },
+    {
+      "image": "10.jpg",
+      "pageId": "p10",
+      "pageAudio": "10.mp3",
+      "pageAudioDuration": 2.3754,
+      "sentences": [
+        {
+          "text": "We can see four blue kites.",
+          "zh": "我们能看见4个蓝色的风筝。",
+          "time": [
+            0,
+            2.3754
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w9-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.23462,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.30711,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.39044,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.47128,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.5621,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w9-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65792,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "10.guide.mp3",
+      "guideText": "What color do you see? Blue. Count with me! one, two, three, four. We can see four blue kites."
+    },
+    {
+      "image": "11.jpg",
+      "pageId": "p11",
+      "pageAudio": "11.mp3",
+      "pageAudioDuration": 2.6923,
+      "sentences": [
+        {
+          "text": "We can see five golden kites.",
+          "zh": "我们能看见5个金色的风筝。",
+          "time": [
+            0,
+            2.6923
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w10-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.2142,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28669,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37002,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-3",
+          "word": "five",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45085,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53169,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w10-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.67834,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "11.guide.mp3",
+      "guideText": "What color do you see? Golden. Count with me! one, two, three, four, five. We can see five golden kites."
+    },
+    {
+      "image": "12.jpg",
+      "pageId": "p12",
+      "pageAudio": "12.mp3",
+      "pageAudioDuration": 2.6215,
+      "sentences": [
+        {
+          "text": "We can see six purple kites.",
+          "zh": "我们能看见6个紫色的风筝。",
+          "time": [
+            0,
+            2.6215
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w11-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.22587,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.29835,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.38169,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-3",
+          "word": "six",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.46252,
+            0.85,
+            0.055,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52752,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w11-5",
+          "word": "kites",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66667,
+            0.85,
+            0.10746,
+            0.08
+          ],
+          "zh": "风筝"
+        }
+      ],
+      "guideAudio": "12.guide.mp3",
+      "guideText": "What color do you see? Purple. Count with me! one, two, three, four, five, six. We can see six purple kites."
+    }
+  ],
+  "audio": {
+    "mode": "per_page"
+  },
+  "wordCoverage": "full",
+  "quizzes": [
+    {
+      "quizId": "count",
+      "scope": "book",
+      "sourcePageId": "p02",
+      "type": "image_choice",
+      "prompt": "Find two kites.",
+      "answerId": "b",
+      "options": [
+        {
+          "id": "a",
+          "label": "One",
+          "image": "01.jpg"
+        },
+        {
+          "id": "b",
+          "label": "Two",
+          "image": "02.jpg"
+        }
+      ]
+    }
+  ]
+}

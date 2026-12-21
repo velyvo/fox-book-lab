@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "fox-book-v1.2",
+  "bookId": "c2f82f36-609c-5c11-9450-efd87eb7ad4e",
+  "title": "Look at the Boats",
+  "revisionId": "r1",
+  "language": "en",
+  "visual": {
+    "type": "images"
+  },
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "01.jpg",
+      "pageId": "p01"
+    },
+    {
+      "image": "02.jpg",
+      "pageId": "p02"
+    },
+    {
+      "image": "03.jpg",
+      "pageId": "p03"
+    },
+    {
+      "image": "04.jpg",
+      "pageId": "p04"
+    },
+    {
+      "image": "05.jpg",
+      "pageId": "p05"
+    },
+    {
+      "image": "06.jpg",
+      "pageId": "p06"
+    }
+  ],
+  "audio": {
+    "mode": "unaligned",
+    "url": "story.mp3",
+    "duration": 11.9443
+  }
+}

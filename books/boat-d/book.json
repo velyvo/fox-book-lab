@@ -1,0 +1,1431 @@
+{
+  "schemaVersion": "fox-book-v1.2",
+  "bookId": "129c817e-eda3-5b13-96a1-26b7a4938b38",
+  "title": "A Day with Boats",
+  "revisionId": "r1",
+  "language": "en",
+  "visual": {
+    "type": "images"
+  },
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "01.jpg",
+      "pageId": "p01",
+      "pageAudio": "01.mp3",
+      "pageAudioDuration": 2.3908,
+      "sentences": [
+        {
+          "text": "We can see one pink boat.",
+          "zh": "我们能看见1个粉色的帆船。",
+          "time": [
+            0,
+            2.3908
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w0-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.24126,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.31375,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.39708,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.47792,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w0-4",
+          "word": "pink",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.56208,
+            0.85,
+            0.085,
+            0.08
+          ],
+          "zh": "粉色"
+        },
+        {
+          "wordId": "w0-5",
+          "word": "boat",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65708,
+            0.85,
+            0.10165,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ],
+      "guideAudio": "01.guide.mp3",
+      "guideText": "What color do you see? Pink. Count with me! one. We can see one pink boat."
+    },
+    {
+      "image": "02.jpg",
+      "pageId": "p02",
+      "pageAudio": "02.mp3",
+      "pageAudioDuration": 2.3156,
+      "sentences": [
+        {
+          "text": "We can see two red boats.",
+          "zh": "我们能看见2个红色的帆船。",
+          "time": [
+            0,
+            2.3156
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w1-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.23962,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.31211,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.39544,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.47628,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w1-4",
+          "word": "red",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.55876,
+            0.85,
+            0.06749,
+            0.08
+          ],
+          "zh": "红色"
+        },
+        {
+          "wordId": "w1-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.63625,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "pageId": "p03",
+      "pageAudio": "03.mp3",
+      "pageAudioDuration": 2.3504,
+      "sentences": [
+        {
+          "text": "We can see three blue boats.",
+          "zh": "我们能看见3个蓝色的帆船。",
+          "time": [
+            0,
+            2.3504
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w2-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.21421,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28669,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37003,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45086,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w2-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.56585,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w2-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66167,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ],
+      "guideAudio": "03.guide.mp3",
+      "guideText": "What color do you see? Blue. Count with me! one, two, three. We can see three blue boats."
+    },
+    {
+      "image": "04.jpg",
+      "pageId": "p04",
+      "pageAudio": "04.mp3",
+      "pageAudioDuration": 2.6356,
+      "sentences": [
+        {
+          "text": "We can see four golden boats.",
+          "zh": "我们能看见4个金色的帆船。",
+          "time": [
+            0,
+            2.6356
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w3-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20087,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.27336,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.35669,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.43753,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w3-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52835,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w3-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.675,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "pageId": "p05",
+      "pageAudio": "05.mp3",
+      "pageAudioDuration": 2.6157,
+      "sentences": [
+        {
+          "text": "We can see five purple boats.",
+          "zh": "我们能看见5个紫色的帆船。",
+          "time": [
+            0,
+            2.6157
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w4-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20962,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.2821,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.36544,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-3",
+          "word": "five",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.44627,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w4-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.5271,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w4-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66626,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ],
+      "guideAudio": "05.guide.mp3",
+      "guideText": "What color do you see? Purple. Count with me! one, two, three, four, five. We can see five purple boats."
+    },
+    {
+      "image": "06.jpg",
+      "pageId": "p06",
+      "pageAudio": "06.mp3",
+      "pageAudioDuration": 2.5722,
+      "sentences": [
+        {
+          "text": "We can see six green boats.",
+          "zh": "我们能看见6个绿色的帆船。",
+          "time": [
+            0,
+            2.5722
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w5-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.22379,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.29628,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37961,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-3",
+          "word": "six",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.46044,
+            0.85,
+            0.055,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w5-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52544,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w5-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65208,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "pageId": "p07",
+      "pageAudio": "07.mp3",
+      "pageAudioDuration": 2.2477,
+      "sentences": [
+        {
+          "text": "We can see one red boat.",
+          "zh": "我们能看见1个红色的帆船。",
+          "time": [
+            0,
+            2.2477
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w6-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.25002,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.32251,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.40584,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.48667,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w6-4",
+          "word": "red",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.57084,
+            0.85,
+            0.06749,
+            0.08
+          ],
+          "zh": "红色"
+        },
+        {
+          "wordId": "w6-5",
+          "word": "boat",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64833,
+            0.85,
+            0.10165,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ],
+      "guideAudio": "07.guide.mp3",
+      "guideText": "What color do you see? Red. Count with me! one. We can see one red boat."
+    },
+    {
+      "image": "08.jpg",
+      "pageId": "p08",
+      "pageAudio": "08.mp3",
+      "pageAudioDuration": 2.3126,
+      "sentences": [
+        {
+          "text": "We can see two blue boats.",
+          "zh": "我们能看见2个蓝色的帆船。",
+          "time": [
+            0,
+            2.3126
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w7-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.23046,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.30294,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.38628,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.46711,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w7-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.5496,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w7-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.64542,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ]
+    },
+    {
+      "image": "09.jpg",
+      "pageId": "p09",
+      "pageAudio": "09.mp3",
+      "pageAudioDuration": 2.6035,
+      "sentences": [
+        {
+          "text": "We can see three golden boats.",
+          "zh": "我们能看见3个金色的帆船。",
+          "time": [
+            0,
+            2.6035
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w8-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.18879,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.26128,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.34461,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.42544,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w8-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54043,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w8-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.68708,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ],
+      "guideAudio": "09.guide.mp3",
+      "guideText": "What color do you see? Golden. Count with me! one, two, three. We can see three golden boats."
+    },
+    {
+      "image": "10.jpg",
+      "pageId": "p10",
+      "pageAudio": "10.mp3",
+      "pageAudioDuration": 2.5223,
+      "sentences": [
+        {
+          "text": "We can see four purple boats.",
+          "zh": "我们能看见4个紫色的帆船。",
+          "time": [
+            0,
+            2.5223
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w9-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20462,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.27711,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.36044,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.44128,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w9-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.5321,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w9-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.67125,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ]
+    },
+    {
+      "image": "11.jpg",
+      "pageId": "p11",
+      "pageAudio": "11.mp3",
+      "pageAudioDuration": 2.5192,
+      "sentences": [
+        {
+          "text": "We can see five green boats.",
+          "zh": "我们能看见5个绿色的帆船。",
+          "time": [
+            0,
+            2.5192
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w10-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.21587,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28836,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.37169,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-3",
+          "word": "five",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.45253,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w10-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53336,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w10-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ],
+      "guideAudio": "11.guide.mp3",
+      "guideText": "What color do you see? Green. Count with me! one, two, three, four, five. We can see five green boats."
+    },
+    {
+      "image": "12.jpg",
+      "pageId": "p12",
+      "pageAudio": "12.mp3",
+      "pageAudioDuration": 2.6006,
+      "sentences": [
+        {
+          "text": "We can see six pink boats.",
+          "zh": "我们能看见6个粉色的帆船。",
+          "time": [
+            0,
+            2.6006
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w11-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.23961,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.3121,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.39543,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-3",
+          "word": "six",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.47626,
+            0.85,
+            0.055,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w11-4",
+          "word": "pink",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54126,
+            0.85,
+            0.085,
+            0.08
+          ],
+          "zh": "粉色"
+        },
+        {
+          "wordId": "w11-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.63626,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ]
+    },
+    {
+      "image": "13.jpg",
+      "pageId": "p13",
+      "pageAudio": "13.mp3",
+      "pageAudioDuration": 2.2826,
+      "sentences": [
+        {
+          "text": "We can see one blue boat.",
+          "zh": "我们能看见1个蓝色的帆船。",
+          "time": [
+            0,
+            2.2826
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w12-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.24085,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w12-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.31334,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w12-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.39667,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w12-3",
+          "word": "one",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.47751,
+            0.85,
+            0.07417,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w12-4",
+          "word": "blue",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.56167,
+            0.85,
+            0.08582,
+            0.08
+          ],
+          "zh": "蓝色"
+        },
+        {
+          "wordId": "w12-5",
+          "word": "boat",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.65749,
+            0.85,
+            0.10165,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ],
+      "guideAudio": "13.guide.mp3",
+      "guideText": "What color do you see? Blue. Count with me! one. We can see one blue boat."
+    },
+    {
+      "image": "14.jpg",
+      "pageId": "p14",
+      "pageAudio": "14.mp3",
+      "pageAudioDuration": 2.5643,
+      "sentences": [
+        {
+          "text": "We can see two golden boats.",
+          "zh": "我们能看见2个金色的帆船。",
+          "time": [
+            0,
+            2.5643
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w13-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.20504,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w13-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.27753,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w13-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.36086,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w13-3",
+          "word": "two",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.44169,
+            0.85,
+            0.07249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w13-4",
+          "word": "golden",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.52418,
+            0.85,
+            0.13665,
+            0.08
+          ],
+          "zh": "金色"
+        },
+        {
+          "wordId": "w13-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.67083,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ]
+    },
+    {
+      "image": "15.jpg",
+      "pageId": "p15",
+      "pageAudio": "15.mp3",
+      "pageAudioDuration": 2.5103,
+      "sentences": [
+        {
+          "text": "We can see three purple boats.",
+          "zh": "我们能看见3个紫色的帆船。",
+          "time": [
+            0,
+            2.5103
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w14-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.19254,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w14-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.26503,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w14-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.34836,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w14-3",
+          "word": "three",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.42919,
+            0.85,
+            0.10499,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w14-4",
+          "word": "purple",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.54418,
+            0.85,
+            0.12915,
+            0.08
+          ],
+          "zh": "紫色"
+        },
+        {
+          "wordId": "w14-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.68333,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ],
+      "guideAudio": "15.guide.mp3",
+      "guideText": "What color do you see? Purple. Count with me! one, two, three. We can see three purple boats."
+    },
+    {
+      "image": "16.jpg",
+      "pageId": "p16",
+      "pageAudio": "16.mp3",
+      "pageAudioDuration": 2.4639,
+      "sentences": [
+        {
+          "text": "We can see four green boats.",
+          "zh": "我们能看见4个绿色的帆船。",
+          "time": [
+            0,
+            2.4639
+          ]
+        }
+      ],
+      "words": [
+        {
+          "wordId": "w15-0",
+          "word": "We",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.21088,
+            0.85,
+            0.06249,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w15-1",
+          "word": "can",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.28337,
+            0.85,
+            0.07333,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w15-2",
+          "word": "see",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.3667,
+            0.85,
+            0.07083,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w15-3",
+          "word": "four",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.44753,
+            0.85,
+            0.08082,
+            0.08
+          ]
+        },
+        {
+          "wordId": "w15-4",
+          "word": "green",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.53835,
+            0.85,
+            0.11664,
+            0.08
+          ],
+          "zh": "绿色"
+        },
+        {
+          "wordId": "w15-5",
+          "word": "boats",
+          "sentenceIndex": 0,
+          "bbox": [
+            0.66499,
+            0.85,
+            0.12413,
+            0.08
+          ],
+          "zh": "帆船"
+        }
+      ]
+    }
+  ],
+  "audio": {
+    "mode": "per_page"
+  },
+  "wordCoverage": "full",
+  "quizzes": [
+    {
+      "quizId": "count",
+      "scope": "book",
+      "sourcePageId": "p02",
+      "type": "image_choice",
+      "prompt": "Find two boats.",
+      "answerId": "b",
+      "options": [
+        {
+          "id": "a",
+          "label": "One",
+          "image": "01.jpg"
+        },
+        {
+          "id": "b",
+          "label": "Two",
+          "image": "02.jpg"
+        }
+      ]
+    }
+  ]
+}

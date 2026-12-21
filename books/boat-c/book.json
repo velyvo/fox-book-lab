@@ -1,0 +1,82 @@
+{
+  "schemaVersion": "fox-book-v1.2",
+  "bookId": "bf7e94d6-03cc-5531-b4d4-8ab26e44221c",
+  "title": "Count the Boats",
+  "revisionId": "r1",
+  "language": "en",
+  "visual": {
+    "type": "images"
+  },
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "01.jpg",
+      "pageId": "p01",
+      "time": [
+        0.0,
+        2.0798
+      ]
+    },
+    {
+      "image": "02.jpg",
+      "pageId": "p02",
+      "time": [
+        2.0798,
+        4.2368
+      ]
+    },
+    {
+      "image": "03.jpg",
+      "pageId": "p03",
+      "time": [
+        4.2368,
+        6.3095
+      ]
+    },
+    {
+      "image": "04.jpg",
+      "pageId": "p04",
+      "time": [
+        6.3095,
+        8.4208
+      ]
+    },
+    {
+      "image": "05.jpg",
+      "pageId": "p05",
+      "time": [
+        8.4208,
+        10.8395
+      ]
+    },
+    {
+      "image": "06.jpg",
+      "pageId": "p06",
+      "time": [
+        10.8395,
+        13.1986
+      ]
+    },
+    {
+      "image": "07.jpg",
+      "pageId": "p07",
+      "time": [
+        13.1986,
+        15.3171
+      ]
+    },
+    {
+      "image": "08.jpg",
+      "pageId": "p08",
+      "time": [
+        15.3171,
+        17.3499
+      ]
+    }
+  ],
+  "audio": {
+    "mode": "full",
+    "url": "story.mp3",
+    "duration": 17.3499
+  }
+}

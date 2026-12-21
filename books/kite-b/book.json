@@ -1,0 +1,42 @@
+{
+  "schemaVersion": "fox-book-v1.2",
+  "bookId": "d51ac896-f146-5f81-9687-f6238a8d7324",
+  "title": "Look at the Kites",
+  "revisionId": "r1",
+  "language": "en",
+  "visual": {
+    "type": "images"
+  },
+  "cover": "cover.jpg",
+  "pages": [
+    {
+      "image": "01.jpg",
+      "pageId": "p01"
+    },
+    {
+      "image": "02.jpg",
+      "pageId": "p02"
+    },
+    {
+      "image": "03.jpg",
+      "pageId": "p03"
+    },
+    {
+      "image": "04.jpg",
+      "pageId": "p04"
+    },
+    {
+      "image": "05.jpg",
+      "pageId": "p05"
+    },
+    {
+      "image": "06.jpg",
+      "pageId": "p06"
+    }
+  ],
+  "audio": {
+    "mode": "unaligned",
+    "url": "story.mp3",
+    "duration": 12.0223
+  }
+}
