@@ -18,9 +18,17 @@
                   "revisionId": "r1",
                   "manifestPath": "books/kite-a/book.json",
                   "cover": "books/kite-a/cover.jpg",
-                  "manifestSha256": "f40443a6fb158c897da9286e46d8d00aeed31a09e27580ab742308cefff5cd5f"
+                  "manifestSha256": "f40443a6fb158c897da9286e46d8d00aeed31a09e27580ab742308cefff5cd5f",
+                  "pageCount": 4,
+                  "capabilities": {
+                    "audio": "none",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "6bb28b13-9583-5172-8f87-a8629b5648b8"
             },
             {
               "title": "B",
@@ -32,11 +40,20 @@
                   "revisionId": "r1",
                   "manifestPath": "books/kite-b/book.json",
                   "cover": "books/kite-b/cover.jpg",
-                  "manifestSha256": "f7ee94928e3c0e8e861c894066fd9cd77a20cde36ff95b2f9a77abfd3084b7c0"
+                  "manifestSha256": "f7ee94928e3c0e8e861c894066fd9cd77a20cde36ff95b2f9a77abfd3084b7c0",
+                  "pageCount": 6,
+                  "capabilities": {
+                    "audio": "unaligned",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "08bbaafa-91a0-5dac-a18d-00a0a91ad426"
             }
-          ]
+          ],
+          "seriesId": "9d266887-7141-57db-afdf-c63c2389efe9"
         },
         {
           "title": "Read Along",
@@ -51,9 +68,17 @@
                   "revisionId": "r1",
                   "manifestPath": "books/kite-c/book.json",
                   "cover": "books/kite-c/cover.jpg",
-                  "manifestSha256": "c272c2650d48c3ffd0f70f14f0c7d1d1dfa27c983484090673423d5be610ce77"
+                  "manifestSha256": "c272c2650d48c3ffd0f70f14f0c7d1d1dfa27c983484090673423d5be610ce77",
+                  "pageCount": 8,
+                  "capabilities": {
+                    "audio": "full",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "83cd67bf-7c3b-5ae0-b836-b1e044327331"
             },
             {
               "title": "D",
@@ -65,13 +90,23 @@
                   "revisionId": "r1",
                   "manifestPath": "books/kite-d/book.json",
                   "cover": "books/kite-d/cover.jpg",
-                  "manifestSha256": "07e8b00712b0e3163aa16ee7a7f8c08d0745ccffec6083188f8936b09b14eced"
+                  "manifestSha256": "07e8b00712b0e3163aa16ee7a7f8c08d0745ccffec6083188f8936b09b14eced",
+                  "pageCount": 12,
+                  "capabilities": {
+                    "audio": "per_page",
+                    "guide": "full",
+                    "words": true,
+                    "quiz": true
+                  }
                 }
-              ]
+              ],
+              "levelId": "9f4e91f9-bdf2-519a-953f-1d0a01d9e90e"
             }
-          ]
+          ],
+          "seriesId": "693b5b2f-d5d9-5abc-8aba-0d25ca310037"
         }
-      ]
+      ],
+      "productId": "70094cbc-1578-5f6f-b51c-32cc3104e698"
     },
     {
       "title": "Harbor Club",
@@ -89,9 +124,17 @@
                   "revisionId": "r1",
                   "manifestPath": "books/boat-a/book.json",
                   "cover": "books/boat-a/cover.jpg",
-                  "manifestSha256": "3d289f6e1a1fce9e385debe045d10f20533a504f094e21ac50be1f671a41d4ba"
+                  "manifestSha256": "3d289f6e1a1fce9e385debe045d10f20533a504f094e21ac50be1f671a41d4ba",
+                  "pageCount": 4,
+                  "capabilities": {
+                    "audio": "none",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "1fc02998-5f6a-5777-8eaf-60b1178c5f7f"
             },
             {
               "title": "B",
@@ -103,11 +146,20 @@
                   "revisionId": "r1",
                   "manifestPath": "books/boat-b/book.json",
                   "cover": "books/boat-b/cover.jpg",
-                  "manifestSha256": "68f6d99165383043f92118d1531b4186d5eafbf401963f7bc3569ffff282b33d"
+                  "manifestSha256": "68f6d99165383043f92118d1531b4186d5eafbf401963f7bc3569ffff282b33d",
+                  "pageCount": 6,
+                  "capabilities": {
+                    "audio": "unaligned",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "4de12fca-1b18-53eb-bbc3-e489c717fa81"
             }
-          ]
+          ],
+          "seriesId": "f3b738e4-e9a2-5f61-98ab-b917a4f48868"
         },
         {
           "title": "Read Along",
@@ -122,9 +174,17 @@
                   "revisionId": "r1",
                   "manifestPath": "books/boat-c/book.json",
                   "cover": "books/boat-c/cover.jpg",
-                  "manifestSha256": "6e5c442c6ba055b72040aa4c7c062e23d3416a70066d4c93c46a1ad8f96cc107"
+                  "manifestSha256": "6e5c442c6ba055b72040aa4c7c062e23d3416a70066d4c93c46a1ad8f96cc107",
+                  "pageCount": 8,
+                  "capabilities": {
+                    "audio": "full",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "81458309-0bba-5ff3-aed0-a70176b88d78"
             },
             {
               "title": "D",
@@ -136,13 +196,23 @@
                   "revisionId": "r1",
                   "manifestPath": "books/boat-d/book.json",
                   "cover": "books/boat-d/cover.jpg",
-                  "manifestSha256": "f290c5d0c4d4e5e57b3c2ba0114efae4a9cd485800290a83432de8885988ae4c"
+                  "manifestSha256": "f290c5d0c4d4e5e57b3c2ba0114efae4a9cd485800290a83432de8885988ae4c",
+                  "pageCount": 16,
+                  "capabilities": {
+                    "audio": "per_page",
+                    "guide": "partial",
+                    "words": true,
+                    "quiz": true
+                  }
                 }
-              ]
+              ],
+              "levelId": "385f09eb-3928-5a65-a608-2a42f0908eef"
             }
-          ]
+          ],
+          "seriesId": "2011e746-eb41-506a-8270-cb570566a4fe"
         }
-      ]
+      ],
+      "productId": "de16555e-6921-5eb8-aed8-25f6f6f49d72"
     },
     {
       "title": "Garden Club",
@@ -160,9 +230,17 @@
                   "revisionId": "r1",
                   "manifestPath": "books/flower-a/book.json",
                   "cover": "books/flower-a/cover.jpg",
-                  "manifestSha256": "4304eb7b730a82a5a678625d851ede390f7440a13ec3b62137512608ebd9ede7"
+                  "manifestSha256": "4304eb7b730a82a5a678625d851ede390f7440a13ec3b62137512608ebd9ede7",
+                  "pageCount": 4,
+                  "capabilities": {
+                    "audio": "none",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "307fa900-563b-5949-a019-c4e9ed39b9d3"
             },
             {
               "title": "B",
@@ -174,11 +252,20 @@
                   "revisionId": "r1",
                   "manifestPath": "books/flower-b/book.json",
                   "cover": "books/flower-b/cover.jpg",
-                  "manifestSha256": "e84a9ecf2a01686b5cbdd9a3b792b7123359d1ca2e0d43b99dd4f136341aac0d"
+                  "manifestSha256": "e84a9ecf2a01686b5cbdd9a3b792b7123359d1ca2e0d43b99dd4f136341aac0d",
+                  "pageCount": 6,
+                  "capabilities": {
+                    "audio": "unaligned",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "5f029384-d6c2-5873-8084-2bb065e868ec"
             }
-          ]
+          ],
+          "seriesId": "187a120a-7771-51c3-a72d-39b8cd8d242f"
         },
         {
           "title": "Read Along",
@@ -193,9 +280,17 @@
                   "revisionId": "r1",
                   "manifestPath": "books/flower-c/book.json",
                   "cover": "books/flower-c/cover.jpg",
-                  "manifestSha256": "7f4a5f5e716b2f4d3f2e71db913e8ae1031dd7f2afcde4c0ffd40f9d55c76d1b"
+                  "manifestSha256": "7f4a5f5e716b2f4d3f2e71db913e8ae1031dd7f2afcde4c0ffd40f9d55c76d1b",
+                  "pageCount": 8,
+                  "capabilities": {
+                    "audio": "full",
+                    "guide": "none",
+                    "words": false,
+                    "quiz": false
+                  }
                 }
-              ]
+              ],
+              "levelId": "0f939227-88ee-5f0f-83b3-2122e91bd197"
             },
             {
               "title": "D",
@@ -207,13 +302,25 @@
                   "revisionId": "r1",
                   "manifestPath": "books/flower-d/book.json",
                   "cover": "books/flower-d/cover.jpg",
-                  "manifestSha256": "3b3ca6d262c38a6bbf0dc812902474cba95eb61c0ff8463e3a590fc52cf7130b"
+                  "manifestSha256": "3b3ca6d262c38a6bbf0dc812902474cba95eb61c0ff8463e3a590fc52cf7130b",
+                  "pageCount": 24,
+                  "capabilities": {
+                    "audio": "per_page",
+                    "guide": "full",
+                    "words": true,
+                    "quiz": true
+                  }
                 }
-              ]
+              ],
+              "levelId": "232fdb3d-1493-57ba-aafb-23e8392e8bab"
             }
-          ]
+          ],
+          "seriesId": "aebcf73b-ef25-5036-9eaa-07616a3f3bee"
         }
-      ]
+      ],
+      "productId": "bd81564f-066c-5144-a232-215b31dc0134"
     }
-  ]
+  ],
+  "revision": 1,
+  "generatedAt": "2026-12-21T02:55:49+00:00"
 }
